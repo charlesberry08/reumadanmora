@@ -156,12 +156,14 @@
   window.crearVideo = function (v, span, etiqueta) {
     const raiz = document.body.dataset.raiz || '', hay = !!(v.id || v.archivo);
     const poster = v.archivo ? raiz + v.poster : v.id ? `https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg` : raiz + 'images/web/consultorio2-1200.webp';
+    // "rotulado": la miniatura ya trae el título y el tema (miniaturas de YouTube del doctor); el pie queda solo para lectores de pantalla
+    const rotulado = v.rotulado ?? !!v.id;
     const fig = document.createElement('figure');
-    fig.className = `tile tile-video ${span} reveal` + (hay ? '' : ' pendiente') + (v.archivo ? ' propio' : '');
+    fig.className = `tile tile-video ${span} reveal` + (hay ? '' : ' pendiente') + (v.archivo ? ' propio' : '') + (rotulado ? ' rotulado' : '');
     fig.innerHTML = `
       <img src="${poster}" alt="" loading="lazy" decoding="async" ${v.id ? `onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'"` : ''} />
       <button class="video-play" type="button" aria-label="Reproducir: ${v.titulo}" ${hay ? '' : 'disabled'}><i class="fa-solid fa-play" aria-hidden="true"></i></button>
-      <figcaption class="video-pie"><span class="video-tema">${etiqueta}</span><strong>${v.titulo}</strong>${hay ? '' : '<span class="video-nota">Próximamente</span>'}</figcaption>`;
+      <figcaption class="video-pie${rotulado ? ' sr-only' : ''}"><span class="video-tema">${etiqueta}</span><strong>${v.titulo}</strong>${hay ? '' : '<span class="video-nota">Próximamente</span>'}</figcaption>`;
     if (v.archivo) fig.querySelector('.video-play').addEventListener('click', () => {
       const vid = document.createElement('video');
       vid.src = raiz + v.archivo; vid.poster = poster; vid.controls = true; vid.playsInline = true; vid.preload = 'metadata';

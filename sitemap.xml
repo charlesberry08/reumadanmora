@@ -22,8 +22,152 @@
       <video:publication_date>2026-10-17</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>monthly</changefreq>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/apCOAWHMSbw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Puedo tomar antiinflamatorios por mi cuenta mucho tiempo?</video:title>
+      <video:description>¿Me debo automedicar por tiempo prolongado con antiinflamatorios no esteroideos (AINE)? La respuesta sencilla es no, y en este video te doy las dos razones.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/apCOAWHMSbw</video:player_loc>
+      <video:duration>75</video:duration>
+      <video:publication_date>2026-12-10</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9-gF6qaAM50/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Mis articulaciones se doblan de más y me duelen?</video:title>
+      <video:description>¿Tus articulaciones se estiran muchísimo, eres joven y tienes dolor articular? Con esos datos pudieras tener síndrome de hiperlaxitud articular benigna.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/9-gF6qaAM50</video:player_loc>
+      <video:duration>63</video:duration>
+      <video:publication_date>2026-12-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/cxI3q8kSLJk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Me puedo vacunar si tengo una enfermedad reumática?</video:title>
+      <video:description>Sí: vacunarte es necesario cuando vives con una enfermedad reumática sistémica autoinmune. En otoño e invierno, cuando las infecciones respiratorias son más frecuentes, las vacunas contra COVID, influenza y neumococo ayudan a enfermar menos y, si te enfermas, a evitar las formas graves.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/cxI3q8kSLJk</video:player_loc>
+      <video:duration>96</video:duration>
+      <video:publication_date>2026-12-03</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/YRh13VRWczg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Por qué mis manos se ponen blancas o moradas con el frío?</video:title>
+      <video:description>Cuando los días son fríos y grises, ¿tus manos cambian de color: blanco, rojo o morado azuloso? Eso se llama fenómeno de Raynaud, y en este video te explico qué es y qué puedes hacer para que te dé menos seguido.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/YRh13VRWczg</video:player_loc>
+      <video:duration>78</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DcTDe4dn-CE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Puedo tener mascotas si tomo inmunosupresores?</video:title>
+      <video:description>Sí puedes tener mascotas durante el tratamiento con inmunosupresores para tu enfermedad reumática autoinmune. No está contraindicado, pero hay cuidados que debes tener en cuenta:</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DcTDe4dn-CE</video:player_loc>
+      <video:duration>94</video:duration>
+      <video:publication_date>2026-11-23</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/X3zv2_i6Ogg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Qué llevar a tu primera consulta de reumatología?</video:title>
+      <video:description>Tips para llegar preparado a tu primera consulta de reumatología.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/X3zv2_i6Ogg</video:player_loc>
+      <video:duration>116</video:duration>
+      <video:publication_date>2026-11-20</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/4_zkLVwl-r4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Qué es la enfermedad por cristales de calcio?</video:title>
+      <video:description>Una enfermedad reumática inflamatoria mucho más frecuente en adultos mayores que en jóvenes: la enfermedad por cristales de pirofosfato de calcio.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/4_zkLVwl-r4</video:player_loc>
+      <video:duration>97</video:duration>
+      <video:publication_date>2026-11-19</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/z9dHaBhFklk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Cómo se usan bien los glucocorticoides?</video:title>
+      <video:description>En reumatología, los glucocorticoides (prednisona, dexametasona, metilprednisolona, entre otros) son medicamentos extremadamente útiles. La clave está en saber usarlos.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/z9dHaBhFklk</video:player_loc>
+      <video:duration>112</video:duration>
+      <video:publication_date>2026-11-18</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/tw48eYoFha0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿La artritis solo da en adultos mayores?</video:title>
+      <video:description>Una creencia muy arraigada es que la artritis afecta únicamente a los adultos mayores. No es cierto.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/tw48eYoFha0</video:player_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-11-17</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/awB3grsAcW8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Qué es la enfermedad de Sjögren?</video:title>
+      <video:description>La enfermedad de Sjögren en menos de un minuto.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/awB3grsAcW8</video:player_loc>
+      <video:duration>54</video:duration>
+      <video:publication_date>2026-11-11</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/vpBq4WbXdsE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Tengo que hacer ejercicio si tengo una enfermedad reumática?</video:title>
+      <video:description>Sí, sí tienes que hacer ejercicio. La pregunta es cuál. Te explico lo que hoy tiene mejor evidencia:</video:description>
+      <video:player_loc>https://www.youtube.com/embed/vpBq4WbXdsE</video:player_loc>
+      <video:duration>82</video:duration>
+      <video:publication_date>2026-11-09</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/paeIf2GUteQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Puedo embarazarme si tengo lupus?</video:title>
+      <video:description>Sí, pero el embarazo tiene que ser planeado. Te explico el protocolo que seguimos antes de buscarlo:</video:description>
+      <video:player_loc>https://www.youtube.com/embed/paeIf2GUteQ</video:player_loc>
+      <video:duration>85</video:duration>
+      <video:publication_date>2026-11-04</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/d-RAD0LW6Hk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>5 manifestaciones raras del lupus que son urgencia</video:title>
+      <video:description>El lupus eritematoso sistémico puede dar manifestaciones poco frecuentes pero muy graves. En este video te explico cinco y cómo reconocerlas:</video:description>
+      <video:player_loc>https://www.youtube.com/embed/d-RAD0LW6Hk</video:player_loc>
+      <video:duration>108</video:duration>
+      <video:publication_date>2026-11-04</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/qx2yZFs8oX8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Puedo tomar alcohol si tomo metotrexato?</video:title>
+      <video:description>El consumo de alcohol durante el tratamiento con metotrexato no está completamente contraindicado. Un estudio de seguimiento a largo plazo de cerca de 11 mil personas con artritis reumatoide que toman metotrexato no encontró mayor riesgo de daño al hígado con un consumo de no más de 14 unidades d…</video:description>
+      <video:player_loc>https://www.youtube.com/embed/qx2yZFs8oX8</video:player_loc>
+      <video:duration>130</video:duration>
+      <video:publication_date>2026-11-03</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/YO_q-4IxEQU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Tienes una enfermedad reumática y te gustan los tatuajes?</video:title>
+      <video:description>¿Tienes alguna enfermedad reumática y te gustan los tatuajes? Esto es lo que dice la evidencia.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/YO_q-4IxEQU</video:player_loc>
+      <video:duration>70</video:duration>
+      <video:publication_date>2026-10-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/GOSRFSPMcxM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Rigidez articular matutina: 3 señales de alarma</video:title>
+      <video:description>¿Te levantas y no puedes mover bien las manos, las rodillas o la espalda? Eso es rigidez articular matutina, y cuando cumple ciertas señales puede ser el primer síntoma de una enfermedad inflamatoria.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/GOSRFSPMcxM</video:player_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2026-10-21</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://www.reumadanmora.com/images/web/doctor-hero.jpg</image:loc>
