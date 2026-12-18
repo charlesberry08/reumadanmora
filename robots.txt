@@ -1,5 +1,6 @@
 # Dr. Daniel Mora · Reumatología — https://www.reumadanmora.com/
 User-agent: *
+Disallow: /expediente
 Allow: /
 Disallow: /dev-server.py
 Disallow: /DISENO.md

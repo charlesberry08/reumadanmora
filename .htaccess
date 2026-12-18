@@ -16,6 +16,10 @@ Redirect 301 /podcast.html /index.html#videos
 Redirect 301 /sindrome-de-sjogren.html /enfermedad-de-sjogren.html
 Redirect 301 /consultorio.html /contacto.html#consultorio
 
+# Acceso del doctor a su expediente (Lumis, instalación personal). 302 a propósito: el destino cambia
+# cuando la instalación tenga dominio definitivo.
+Redirect 302 /expediente https://expediente.179-236-250-13.sslip.io/
+
 # Archivos internos fuera del público
 <FilesMatch "^(dev-server\.py|DISENO\.md|\.gitignore)$">
   Require all denied
