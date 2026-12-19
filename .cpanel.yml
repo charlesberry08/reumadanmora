@@ -4,8 +4,9 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/bspycoic/public_html
-    - /bin/mkdir -p $DEPLOYPATH/css $DEPLOYPATH/js $DEPLOYPATH/fonts $DEPLOYPATH/images/web $DEPLOYPATH/images/marca $DEPLOYPATH/images/og $DEPLOYPATH/videos
+    - /bin/mkdir -p $DEPLOYPATH/css $DEPLOYPATH/js $DEPLOYPATH/fonts $DEPLOYPATH/images/web $DEPLOYPATH/images/marca $DEPLOYPATH/images/og $DEPLOYPATH/videos $DEPLOYPATH/expediente
     - /bin/cp -f *.html $DEPLOYPATH/
+    - /bin/cp -f expediente/index.html $DEPLOYPATH/expediente/
     - /bin/cp -f robots.txt sitemap.xml llms.txt .htaccess favicon.ico $DEPLOYPATH/
     - /bin/cp -f css/styles.css $DEPLOYPATH/css/
     - /bin/cp -f js/*.js $DEPLOYPATH/js/
